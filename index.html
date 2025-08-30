@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Coffee & Tea - cafe</title>
+    <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+    <header>
+        <h1> cafe Coffee & Tea</h1>
+        <nav>
+            <ul>
+                <li><a href="#products">our products</a></li>
+                <li><a href="#cart">cart</a></li>
+                <li><a href="#schedule">schedule</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="products" class="products">
+            <h2>our products</h2>
+            <div class="products-container">
+                <div class="product-card">
+                    <div class="product-image coffee-img"><img src="pics/قهوه عربيه.jpeg " height="300px" width="300px">
+                    </div>
+                    <div class="product-info">
+                        <h3>قهوة عربية</h3>
+                        <p>قهوة عربية أصيلة مع الهيل</p>
+                        <p class="price">price:50 EGP</p>
+                        <button class="add-to-cart" data-product="قهوة عربية" data-price="50">add to cart   </button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image tea-img"> <img src="pics/تنزيل (18).jpeg " height="300px" width="300px">
+                    </div>
+                    <div class="product-info">
+                        <h3>شاي أعشاب</h3>
+                        <p>شاي أعشاب طبيعي منعش</p>
+                        <p class="price">price:130 Egp </p>
+                        <button class="add-to-cart" data-product="شاي أعشاب" data-price="130">  add to cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image espresso-img"> <img src="pics/Espresso Coffee Recipe.jpeg" height="300px" width="300px"></div>
+                    <div class="product-info">
+                        <h3>إسبريسو</h3>
+                        <p>إسبريسو إيطالي قوي</p>
+                        <p class="price"> price:80 EGP </p>
+                        <button class="add-to-cart" data-product="إسبريسو" data-price="80"> add to cart  </button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image cappuccino-img"> <img src="pics/Hot coffee weather___.jpeg" height="300px" width="300px">
+                    </div>
+                    <div class="product-info">
+                        <h3>كابتشينو</h3>
+                        <p>كابتشينو كريمي مع رغوة الحليب</p>
+                        <p class="price">price:90 EGP</p>
+                        <button class="add-to-cart" data-product="كابتشينو" data-price="20">إضافة إلى السلة</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <div id="cart" class="cart">
+            <h2>سلة التسوق</h2>
+            <div class="cart-items">
+                <p class="empty-cart-msg">empty cart </p>
+            </div>
+            <div class="cart-total">total-price:0 EGP</div>
+            <button class="checkout-btn">purchase done </button>
+        </section>
+        
+        <section id="schedule" class="schedule">
+            <h2>schedule</h2>
+            <table>
+                <tr>
+                    <th>day</th>
+                    <th>from</th>
+                    <th>to</th>
+                </tr>
+                <tr>
+                    <td>Sunday - Thursday</td>
+                    <td>7:00 Am</td>
+                    <td>12:00 Am mid-night </td>
+                </tr>
+                <tr>
+                    <td>Friday - Saturday</td>
+                    <td>8:00 Am</td>
+                    <td>1:00 Am mid-night</td>
+                </tr>
+            </table>
+        </section>
+    </main>
+    
+    <footer>
+        <p> cafe Coffee & Tea</p>
+        <p>phone : 0123456789 | email : info@coffeetea.com</p>
+        <p>All rights reserved &copy; 2025</p>
+    </footer>
+
+    <script src="scrips.js"></script>
+</body>
+</html>
